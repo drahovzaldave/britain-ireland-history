@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The authors and academic context behind 10 Politicians Who Shaped Britain and Ireland.">
+  <title>About the Project — The Political Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .about-hero{background:#101c2c;color:#f8f6f0;padding:105px 9% 95px}
+    .about-hero h1{font:500 clamp(54px,7vw,88px)/1.02 "Playfair Display",serif;letter-spacing:-.045em;margin:35px 0 18px}
+    .about-hero h1 i{color:#b85a63;font-weight:400}
+    .about-hero p{max-width:570px;color:#c9cdd0;font:17px/1.7 "Playfair Display",serif}
+    .authors{padding-top:90px;padding-bottom:100px}
+    .authors-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#d4d0c8;margin-top:35px;border:1px solid #d4d0c8}
+    .author{background:#f4f1ea;padding:34px 28px 38px;min-height:210px}
+    .author-number{font:24px "Playfair Display",serif;color:#8c2633}
+    .author h2{font:500 27px "Playfair Display",serif;margin:27px 0 8px}
+    .author p{font-size:10px;letter-spacing:.14em;color:#818181;text-transform:uppercase;margin:0}
+    .project-details{background:#e9e6df;padding:65px 0}
+    .details-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:start}
+    .details-grid h2{font:500 40px/1.15 "Playfair Display",serif;margin:20px 0}
+    .details-grid p{font-size:14px;line-height:1.9;color:#5e6368;max-width:500px}
+    .detail-line{padding:17px 0;border-top:1px solid #cbc7bf;font-size:12px;color:#555}
+    .detail-line:last-child{border-bottom:1px solid #cbc7bf}
+    .detail-line b{display:block;font-size:9px;letter-spacing:.14em;color:#8c2633;margin-bottom:7px}
+    @media(max-width:650px){.about-hero{padding:75px 7%}.authors{padding-top:65px;padding-bottom:70px}.authors-grid{grid-template-columns:1fr}.author{min-height:150px}.details-grid{grid-template-columns:1fr;gap:20px}}
+  </style>
+</head>
+<body>
+  <div class="topline"><span>POLITICAL HISTORY</span><span>BRITAIN &amp; IRELAND · THE 20TH CENTURY</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="Return to homepage"><span class="brand-mark">P</span><span>THE POLITICAL<br>ARCHIVE</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html#home">Home</a><a href="index.html#politicians">The politicians</a><a href="index.html#context">Historical context</a><a href="index.html#sources">Sources</a><a href="about.html">Authors</a>
+    </nav>
+    <span class="edition">SPECIAL EDITION <b>№ 01</b></span>
+  </header>
+  <main>
+    <section class="about-hero">
+      <p class="eyebrow"><span></span> ABOUT THE PROJECT / THE PEOPLE BEHIND IT</p>
+      <h1>Made through<br><i>history &amp; research.</i></h1>
+      <p>A university project exploring ten political figures whose decisions, ideas and leadership helped shape Britain and Ireland during the twentieth century.</p>
+    </section>
+    <section class="authors section-wrap">
+      <div class="section-kicker">THE AUTHORS</div>
+      <h2 style="font:500 clamp(38px,4.4vw,58px)/1.12 'Playfair Display',serif;margin:18px 0 0">The people behind<br><i style="color:#8c2633;font-weight:400">the collection.</i></h2>
+      <div class="authors-grid">
+        <article class="author"><span class="author-number">01</span><h2>David Drahovzal</h2><p>Project author</p></article>
+        <article class="author"><span class="author-number">02</span><h2>Lukáš Lesák</h2><p>Project author</p></article>
+        <article class="author"><span class="author-number">03</span><h2>Zak Reynolds</h2><p>Project author</p></article>
+      </div>
+    </section>
+    <section class="project-details">
+      <div class="section-wrap details-grid">
+        <div><div class="section-kicker">ACADEMIC CONTEXT</div><h2>Britain and Ireland<br><i style="color:#8c2633;font-weight:400">in the 20th Century.</i></h2></div>
+        <div>
+          <div class="detail-line"><b>CREATED</b>2026</div>
+          <div class="detail-line"><b>COURSE</b>Britain and Ireland in the 20th Century</div>
+          <div class="detail-line"><b>INSTITUTION</b>University of Tartu, Estonia</div>
+          <p>This project was created as part of the university course, bringing together historical research on political leadership, institutions, national independence, social change and the relationship between Britain and Ireland.</p>
+          <a class="text-link" href="index.html#politicians">Explore the politicians <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-mark">P</span><span>THE POLITICAL ARCHIVE</span></div>
+    <div><b>10 POLITICIANS WHO SHAPED BRITAIN AND IRELAND</b><p>University of Tartu · Britain and Ireland in the 20th Century · 2026</p></div>
+    <a href="index.html">BACK TO THE COLLECTION ↗</a>
+  </footer>
+  <script>
+    const toggle=document.querySelector(".menu-toggle"),nav=document.querySelector(".main-nav");
+    toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));});
+  </script>
+</body>
+</html>
